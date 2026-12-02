@@ -1,3 +1,18 @@
 [
-  {"id":"brevet-identites-remarquables","date":"2026-12-01","media_id":null,"niveau":"3e","type":"erreur","correction":"Ligne 2 fausse : (2x − 3)² = 4x² − 12x + 9."}
+  {
+    "id": "brevet-identites-remarquables",
+    "date": "2026-12-01",
+    "media_id": null,
+    "niveau": "3e",
+    "type": "erreur",
+    "correction": "Ligne 2 fausse : (2x − 3)² = 4x² − 12x + 9."
+  },
+  {
+    "id": "q-fractions-6e",
+    "date": "2026-12-02",
+    "media_id": "18121069781009507",
+    "niveau": "6e",
+    "type": "qcm",
+    "correction": "B : 2/3. En décimal, 5/8 = 0,625 ; 2/3 ≈ 0,667 ; 7/12 ≈ 0,583 ; 3/5 = 0,6."
+  }
 ]
