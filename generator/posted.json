@@ -22,5 +22,13 @@
     "niveau": "6e",
     "type": "probleme",
     "correction": "12 billes (Tom en a 12, Léa 36)."
+  },
+  {
+    "id": "e-fractions-6e",
+    "date": "2026-12-05",
+    "media_id": "18581356291075724",
+    "niveau": "6e",
+    "type": "erreur",
+    "correction": "1/2 + 1/3 = 3/6 + 2/6 = 5/6. On n'additionne pas les dénominateurs."
   }
 ]
