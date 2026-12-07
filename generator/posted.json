@@ -30,5 +30,13 @@
     "niveau": "6e",
     "type": "erreur",
     "correction": "1/2 + 1/3 = 3/6 + 2/6 = 5/6. On n'additionne pas les dénominateurs."
+  },
+  {
+    "id": "e-relatifs-5e",
+    "date": "2026-12-07",
+    "media_id": "18117241916153958",
+    "niveau": "5e",
+    "type": "erreur",
+    "correction": "(−4) × (−6) = +24. Moins par moins, ça donne plus."
   }
 ]
