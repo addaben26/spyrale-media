@@ -38,5 +38,13 @@
     "niveau": "5e",
     "type": "erreur",
     "correction": "(−4) × (−6) = +24. Moins par moins, ça donne plus."
+  },
+  {
+    "id": "a-divisibilite-6e",
+    "date": "2026-12-08",
+    "media_id": "18081790193452191",
+    "niveau": "6e",
+    "type": "astuce",
+    "correction": null
   }
 ]
